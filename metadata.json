@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Sosial Media",
+  "description": "Platform sosial media mirip Instagram dengan fitur unggah foto, komentar, bagikan (share), story interaktif, dan sistem notifikasi instan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
